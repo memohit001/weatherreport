@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app-container {
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+}
+
+.title {
+  font-size: 32px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.search-box input {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  width: 60%;
+}
+
+.search-box button {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+  background: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.weather-card {
+  background: rgba(255, 255, 255, 0.25);
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 15px;
+  color: #fff;
+  backdrop-filter: blur(10px);
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+.temp {
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+.details {
+  margin-top: 10px;
+  opacity: 0.8;
+}
+
+/* Animation */
+.fade-in {
+  animation: fade 0.7s ease;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.error {
+  color: white;
+  margin-top: 20px;
+  background: rgba(255, 0, 0, 0.3);
+  padding: 10px;
+  border-radius: 10px;
+}
